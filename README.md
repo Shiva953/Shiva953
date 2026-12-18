@@ -17,6 +17,7 @@ i take products from 0→1. two years of freelancing for early teams, lately bui
 <details open>
 <summary><samp><b>$ ls work</b></samp></summary>
 
+<samp><b><a href="https://playscore.fun">playscore</a></b></samp> · football players trade as tokens and pay holders usdc when they top a matchday leaderboard. orders fill in an off-chain rust engine that commits its state to solana in batches<br>
 <samp><b><a href="https://belzin.vercel.app">belzin</a></b></samp> · p2p betting inside a group chat, run by an ai agent · [$3,000 solana foundation grant](https://github.com/user-attachments/assets/f16719c8-6017-4a42-a6da-11f8b8b445b7)<br>
 <samp><b><a href="https://traderdraft.vercel.app">traderdraft</a></b></samp> · a fantasy-style game where top solana traders become tradable tokens<br>
 <samp><b><a href="https://gibbon-cli.vercel.app">gibbon</a></b></samp> · terraform-style plan and apply for gibwork bounties<br>
